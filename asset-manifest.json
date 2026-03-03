@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/flipkart-clone/static/css/main.7792aced.css",
+    "main.js": "/flipkart-clone/static/js/main.5252ee7c.js",
+    "static/js/453.b4de1b9d.chunk.js": "/flipkart-clone/static/js/453.b4de1b9d.chunk.js",
+    "index.html": "/flipkart-clone/index.html",
+    "main.7792aced.css.map": "/flipkart-clone/static/css/main.7792aced.css.map",
+    "main.5252ee7c.js.map": "/flipkart-clone/static/js/main.5252ee7c.js.map",
+    "453.b4de1b9d.chunk.js.map": "/flipkart-clone/static/js/453.b4de1b9d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7792aced.css",
+    "static/js/main.5252ee7c.js"
+  ]
+}
